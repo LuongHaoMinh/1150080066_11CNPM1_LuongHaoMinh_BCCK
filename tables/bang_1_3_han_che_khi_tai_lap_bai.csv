@@ -1,0 +1,8 @@
+﻿Hạn chế hoặc điểm khác biệt,Cách xử lý trong đề tài
+Dữ liệu đối tác (CDA) không công khai,"Thay bằng PhishTank, ghi checksum để tái lập"
+"Không có lớp benign, không có mô hình hay metric phân loại",Bổ sung benign từ Tranco và bộ phân loại LightGBM
+"""Mới đăng ký"" được hiểu theo nhãn của feed","Định nghĩa qua RDAP: tạo không quá 30 ngày trước lần báo cáo đầu tiên; báo cáo thêm các mốc 7, 90 và 365 ngày"
+"WHOIS là văn bản tự do, khó phân tích",Dùng RDAP JSON (RFC 9083) có parser và unit test
+"Bài báo đo gần thời điểm phát hiện, đề tài đo sau","Tách riêng và định lượng nhóm tín hiệu xuất hiện sau báo cáo (Mục 3.4, 4.6)"
+Vòng đời đo bằng passive DNS thương mại,"Không tái lập được, thay bằng tuổi miền lúc bị báo cáo"
+"TLS, VirusTotal, Google Safe Browsing cần API",Nằm ngoài phạm vi đề tài

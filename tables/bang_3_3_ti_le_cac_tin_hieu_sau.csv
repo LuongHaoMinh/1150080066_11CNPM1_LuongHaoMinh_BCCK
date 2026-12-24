@@ -1,0 +1,4 @@
+﻿Tín hiệu,Benign,Phishing,Giải thích
+Trạng thái serverHold / clientHold,"0,4%","42,3%",Registry hoặc registrar đình chỉ sau khi nhận báo cáo
+DNS trả NXDOMAIN,"0,6%","40,8%",Tên miền bị hold thì bị rút khỏi zone
+NS = all-harmless.domains,0,75 tên miền,Nameserver dành cho tên miền bị đình chỉ

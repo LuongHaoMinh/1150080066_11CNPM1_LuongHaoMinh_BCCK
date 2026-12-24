@@ -1,0 +1,7 @@
+﻿Thành phần,Chi phí
+"Trích xuất đặc trưng lexical, gồm so khớp 898 thương hiệu","2,4 ms / tên miền"
+Truy vấn DNS / RDAP,~8–10 / giây; ~5–6 / giây (bị giới hạn tần suất theo registry)
+Huấn luyện LightGBM / RF / char-CNN / char-BiLSTM,"1,5–5,6 s / 2,5–6,7 s / 13–93 s / 41–184 s (tuỳ cỡ tập)"
+Suy luận LightGBM,"0,05 ms / tên miền"
+Kích thước mô hình lưu ra tệp,"LightGBM khoảng 2,1 MB; char n-gram LR khoảng 0,9–1,0 MB; LR 10–17 KB"
+Toàn bộ benchmark (147 lần huấn luyện + 44 kiểm định bootstrap),~41 phút

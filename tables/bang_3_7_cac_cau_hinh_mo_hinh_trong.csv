@@ -1,0 +1,11 @@
+﻿Mã,Mô hình và đặc trưng,Mục đích
+B0,"Logistic Regression, lexical",Baseline chính
+B1,Char n-gram (2–5) TF-IDF + LR,"Baseline mạnh, chỉ dùng chuỗi"
+M1,"LightGBM, lexical không có nhóm thương hiệu",Đo tác dụng của nhóm thương hiệu
+M2,"LightGBM, lexical đầy đủ","Mốc so sánh cho M3, M4"
+M3,"LightGBM, lexical + DNS",Giá trị của DNS trên tập miền còn sống
+M4,"LightGBM, lexical + RDAP",Mô hình chính của đề tài
+M5,"LightGBM, lexical + DNS + RDAP",Bản đầy đủ trên tập miền còn sống
+"A1, A3","Như M4, M5 nhưng bỏ tuổi miền và thời hạn đăng ký",Ablation tuổi miền
+A2,"LightGBM, chỉ RDAP",Ablation lexical
+L0,"LightGBM, mọi đặc trưng kể cả nhóm sau báo cáo","Minh hoạ rò rỉ, không dùng để kết luận"

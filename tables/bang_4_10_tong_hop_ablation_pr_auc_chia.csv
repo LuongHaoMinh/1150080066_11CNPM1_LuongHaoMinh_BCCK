@@ -1,0 +1,7 @@
+﻿So sánh,Δ PR-AUC,Δ Recall@FPR1%,Kết luận
+"Thêm RDAP vào lexical (0,779 → 0,940)","+0,161","+0,280",Cải thiện lớn nhất
+"Bỏ tuổi miền và thời hạn khỏi M4 (0,940 → 0,833)","−0,107","−0,247",Tuổi miền là nguồn chính
+"Bỏ lexical, chỉ RDAP (0,940 → 0,941)","+0,001","−0,010 (FPR 0,1%: −0,103)",Lexical chỉ có ích ở FPR rất thấp
+Bỏ nhóm đặc trưng thương hiệu (lexical),"−0,001","−0,008",Không có tác dụng đo được
+"Thêm DNS (tập miền còn sống, 0,225 → 0,351)","+0,126","+0,023",DNS có giá trị khi không bị nhiễu bởi gỡ miền
+"Thêm tín hiệu sau báo cáo (L0, 0,940 → 0,962)","+0,022","+0,044",Mức thổi phồng do rò rỉ

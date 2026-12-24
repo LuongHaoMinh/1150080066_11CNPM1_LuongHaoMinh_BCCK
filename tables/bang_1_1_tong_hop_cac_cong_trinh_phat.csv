@@ -1,0 +1,19 @@
+﻿Năm,Công trình,Mô hình,Đầu vào,Dữ liệu,Kết quả công bố
+2020,Aljofey et al. [2],Char-level CNN,URL,Tự thu thập + 3 bộ chuẩn,"Acc 95,02% (98,58 / 95,46 / 95,22% trên bộ chuẩn)"
+2020,"Tajaddodianfar et al., Texception [3]",CNN ký tự + từ,URL,Dữ liệu sản xuất,"TPR tăng 126,7% tại FPR 0,01%"
+2020,Palaniappan et al. [4],Logistic Regression,Tên miền + DNS + web,Active DNS,—
+2021,Haynes et al. [5],"ANN, BERT, ELECTRA",URL,Tự thu thập,"ANN chỉ URL: 86,2%; URL+HTML > 96%"
+2021,"Maneriker et al., URLTran [6]",Transformer,URL,Dữ liệu sản xuất,"TPR 86,80% @ FPR 0,01% (baseline 71,20%)"
+2022,Aslam et al. [7],XGBoost + SHAP/LIME,Đặc trưng tên miền,45.000 mẫu,"Acc 98,56%, AUC 0,9991"
+2022,Kara et al. [8],Random Forest,URL + tên miền,32.928 mẫu,"Acc 98,90%"
+2023,Alshingiti et al. [9],"CNN, LSTM, LSTM-CNN",URL,Tự thu thập,"Acc 99,2% (CNN)"
+2023,Zhou et al. [10],LightGBM,Đặc trưng tên miền,—,Kết hợp 2 nhóm đặc trưng tốt hơn 1 nhóm
+2023,Alnemari & Alshammari [11],"ANN, SVM, DT, RF",Đặc trưng URL/tên miền,UCI Phishing Websites,RF tốt nhất
+2023,"Bozkir et al., GramBeddings [12]",CNN + LSTM + Attention,URL (n-gram),800.000 URL,—
+2024,"Prasad & Chandra, PhiUSIIL [13]",Similarity index + incremental,URL + HTML,235.795 URL,"Acc 99,24% (99,79% có tiền huấn luyện)"
+2024,"Opara et al., WebPhish [14]",CNN,URL + HTML,Tự thu thập,Acc 98%
+2024,"Sahingoz et al., DEPHIDES [15]","ANN, CNN, RNN, BRNN, Attention",URL,~5 triệu URL,"Acc 98,74% (CNN)"
+2024,Rashid et al. [16],Domain adaptation,URL,3 bộ dữ liệu,"Mô hình không tổng quát chéo tập; UDA +0,06 F1"
+2024,Chiang & Tsai [17],Ensemble chống concept drift,Liên kết client–domain DNS,Thực + tổng hợp,Xử lý drift và mất cân bằng
+2025,"Chiba et al., DomainLynx [18]",LLM,Tên miền mới đăng ký,1.649 tên miền squatting,"Acc 94,7%; 34.359 nghi ngờ / 2,09 triệu đăng ký mới"
+2026,Agarwal & Vasek [1],Đo lường (không có mô hình),NRD phishing,15.126 tên miền,"Vòng đời trung bình 8,6 ngày"

@@ -1,0 +1,7 @@
+﻿Mã,Mục đích,Tập dữ liệu,Mô hình,Cách chia
+E1,So sánh baseline và mô hình lexical,Lexical,"B0, B1, M1, M2","Theo thời gian, 5 seed"
+E2,Giá trị của thông tin đăng ký,Làm giàu,"B0, B1, M2, M4, A1, A2, L0","Theo thời gian, 5 seed"
+E2b,Giá trị của DNS khi không có rò rỉ do gỡ miền,Miền còn sống,"B0, M2, M3, M5, A3","Theo thời gian, 5 seed"
+E3,So sánh với chia ngẫu nhiên,Cả 3 tập,Các mô hình chính,5-fold phân tầng
+E4,Drift theo thời gian,"Lexical, làm giàu","B0, B1, M2, M4, A1","Train đến 31/12/2025, test từng quý 2026, 3 seed"
+E5,"Phân tích lỗi, SHAP, chi phí",Làm giàu,M4,Seed 2026

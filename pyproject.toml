@@ -1,0 +1,9 @@
+[project]
+name = "nrdphish"
+version = "1.0.0"
+description = "DT033 - Phát hiện tên miền mới đăng ký có nguy cơ phishing (PhishTank + RDAP/DNS + LightGBM)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,7 @@
+﻿Nhóm,Mô hình,Cấu hình chính
+Tuyến tính,"LR, Linear SVM","Chuẩn hoá + one-hot TLD/registrar, class_weight=balanced"
+Xác suất,Gaussian Naive Bayes,—
+Cây,"Decision Tree, Random Forest [28] (300 cây), HistGradientBoosting (300 vòng, tương tự XGBoost [27])",Mã hoá thứ tự biến phân loại
+Mạng nơ-ron,"MLP (64–32, early stopping)",—
+Chuỗi ký tự,"Char n-gram (2–5) TF-IDF + LR; char-CNN (theo [2], [9]; embedding 32, conv k = 3/4/5 × 64); char-BiLSTM [29] (BiLSTM 64)",Chỉ dùng chuỗi tên miền
+Đề tài,"LightGBM (600 cây, 31 lá, scale_pos_weight)",Lexical + RDAP

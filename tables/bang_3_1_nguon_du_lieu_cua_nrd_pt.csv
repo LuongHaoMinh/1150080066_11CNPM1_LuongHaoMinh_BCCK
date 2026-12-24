@@ -1,0 +1,6 @@
+﻿Nguồn,Vai trò,Thời điểm lấy,Kích thước,SHA-256 (rút gọn)
+PhishTank online-valid.json [43],"Nhãn phishing đã xác minh, đang online",30/11/2026,42.382 bản ghi,a720749d…0c87
+Tranco top-1M [21],Lớp đối chứng (benign),30/11/2026,1.000.000 tên miền,dfad8686…6533
+IANA RDAP bootstrap [44],Ánh xạ TLD sang máy chủ RDAP,Bản 20/11/2026,71 KB,85c09e5c…d49d
+"RDAP của registry [24], [25]","Ngày tạo, ngày hết hạn, registrar, trạng thái",Truy vấn 30/11/2026,Khoảng 17 nghìn truy vấn,rdap_cache.jsonl
+DNS (resolver hệ thống),"A, AAAA, NS, MX, TXT, DMARC",Truy vấn 30/11/2026,17.352 tên miền,dns_cache.jsonl

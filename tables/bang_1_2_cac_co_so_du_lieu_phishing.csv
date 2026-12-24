@@ -1,0 +1,11 @@
+﻿Tên,Năm,Quy mô,Mức dữ liệu,Còn cập nhật,Truy cập
+PhishTank [43],2006–nay,~42 nghìn URL online (30/11/2026),URL + thời điểm + IP/ASN,Liên tục,"Miễn phí, giới hạn tần suất"
+Tranco [21],2019–nay,1 triệu tên miền,eTLD+1 + hạng,Hằng ngày,Miễn phí
+UCI Phishing Websites [42],2012,"11.055 mẫu, 30 đặc trưng","Đặc trưng rời rạc, không có URL",Không,UCI
+ISCX-URL2016 (CIC),2016,"5 lớp (benign, spam, phishing, malware, defacement)",URL,Không,Miễn phí
+Vrbančič et al. [22],2020,58.645 và 88.647 website,Đặc trưng,Không,Mendeley
+"Marques et al. [23], [41]",2021,"90.000 tên miền, 34 đặc trưng","Đặc trưng tính sẵn, tên miền ẩn danh",Không,CC BY 4.0
+GramBeddings [12],2023,800.000 URL,URL,Không,Công khai
+"PhiUSIIL [13], [40]",2024,"235.795 URL, 54 đặc trưng",URL + HTML,Không (05/2024),CC BY 4.0
+DEPHIDES [15],2024,~5 triệu URL,URL,Không,Chia sẻ cùng bài báo
+CDA feed (bài báo nền) [1],2023–24,15.126 NRD,FQDN hằng ngày,—,Không công khai

@@ -1,0 +1,7 @@
+﻿Mục,Nội dung
+Mô hình,LightGBM trên 25 đặc trưng lexical và 6 đặc trưng đăng ký (RDAP) tại thời điểm quan sát
+Mục đích,"Xếp hạng ưu tiên tên miền mới để chuyển cho người phân tích (registrar, registry, SOC). Không dùng để tự động đình chỉ"
+Dữ liệu,"NRD-PT-2026: 3.329 phishing tự đăng ký (PhishTank 2023–11/2026) và 10.678 benign (Tranco), chia theo thời gian"
+Hiệu năng,"PR-AUC 0,940 ± 0,001; Recall@FPR 1% 0,790 ± 0,007; khi train đến hết 2025, PR-AUC trên các quý 2026 còn 0,46–0,52"
+Rủi ro,"Benign trong dữ liệu không phải tên miền mới, nên hiệu năng đo được là cận trên. Có thể bị né bằng tên miền đã có tuổi. Có thiên lệch theo TLD và registrar. Drift mạnh"
+Khuyến nghị,Luôn có người xem xét. Huấn luyện lại hằng tháng. Giám sát PSI và FPR theo nhóm. Lưu 3 lý do SHAP cho mỗi quyết định

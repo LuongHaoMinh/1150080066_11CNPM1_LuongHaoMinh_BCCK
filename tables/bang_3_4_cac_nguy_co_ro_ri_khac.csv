@@ -1,0 +1,8 @@
+﻿Nguy cơ,Biện pháp
+Cùng tên miền ở cả train và test,"Gộp về eTLD+1, mỗi tên miền một dòng, có assert"
+Thông tin tương lai lọt vào quá khứ,"Chia theo thời gian, ngưỡng chọn trên đoạn cuối của train"
+Subdomain chỉ có ở phishing,"Đặc trưng lexical chỉ tính trên eTLD+1, vì Tranco không có subdomain"
+Bộ mã hoá biến phân loại học cả từ test,"CategoryEncoder chỉ fit trên train, giá trị hiếm hoặc mới đưa về __other__"
+Trường gắn với cách thu thập nhãn,"n_urls, target, tranco_rank, source không được dùng làm đặc trưng, có unit test"
+Thiếu RDAP ở ccTLD,Tập làm giàu chỉ giữ TLD có máy chủ RDAP
+Benign từ Tranco hầu hết đã lâu năm,"Ablation bỏ tuổi miền, đo FPR của benign theo nhóm tuổi"
