@@ -1,0 +1,61 @@
+# Cấu hình thực nghiệm DT033 - Phát hiện tên miền mới đăng ký có nguy cơ phishing
+# Mọi tham số dùng trong pipeline đều nằm ở đây; mỗi lần chạy sẽ sao chép file này vào thư mục run.
+
+seed: 2026
+seeds: [2026, 2027, 2028, 2029, 2030]   # >= 3 lần chạy (yêu cầu đề tài)
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  results: results
+
+sources:
+  phishtank_official: https://data.phishtank.com/data/online-valid.json
+  # Mirror công khai của đúng feed online-valid.json (dùng khi trang chính thức trả 429)
+  phishtank_mirror: https://raw.githubusercontent.com/ProKn1fe/phishtank-database/master/online-valid.json
+  tranco: https://tranco-list.eu/top-1m.csv.zip
+  iana_rdap_bootstrap: https://data.iana.org/rdap/dns.json
+
+prepare:
+  min_submission: "2023-01-01"      # bỏ các bản ghi quá cũ/thưa
+  benign_ratio: 3                   # số benign / phishing trong tập lexical (mất cân bằng thực tế hơn)
+  benign_rank_min: 1001             # bỏ top-1000 (dùng làm danh sách thương hiệu tham chiếu)
+  brand_reference_top: 1000
+
+enrich:
+  n_phish: 100000                   # số tên miền phishing được làm giàu DNS + RDAP (= tất cả)
+  n_benign: 8000
+  dns_timeout: 3.0
+  dns_workers: 64
+  rdap_workers: 6
+  rdap_min_interval: 0.25           # giây giữa 2 request tới cùng một máy chủ RDAP
+  rdap_timeout: 15
+  rdap_per_host: 4                  # số luồng song song tối đa trên MỘT máy chủ RDAP
+
+labels:
+  nrd_days: 30                      # NRD = tạo <= 30 ngày trước khi bị báo cáo
+  nrd_days_alt: [7, 90, 365]
+
+split:
+  test_fraction: 0.30               # 30% thời gian muộn nhất làm test (time-based split)
+  drift_train_until: "2025-12-31"   # cho thí nghiệm temporal drift
+  drift_window: "QS"                # đánh giá theo quý
+
+model:
+  lgbm:
+    n_estimators: 600
+    learning_rate: 0.05
+    num_leaves: 31
+    min_child_samples: 20
+    subsample: 0.8
+    subsample_freq: 1
+    colsample_bytree: 0.8
+    reg_lambda: 1.0
+  logreg:
+    C: 1.0
+    max_iter: 2000
+
+eval:
+  fpr_targets: [0.001, 0.01]
+  bootstrap: 1000

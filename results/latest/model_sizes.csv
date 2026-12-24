@@ -1,0 +1,17 @@
+dataset,model,model_bytes
+lexical,B0_LR_lexical,17272
+lexical,B1_LR_char_ngram,1036991
+lexical,M1_LGBM_lexical_nobrand,2118597
+lexical,M2_LGBM_lexical,2121277
+enriched,B0_LR_lexical,11457
+enriched,B1_LR_char_ngram,876558
+enriched,M2_LGBM_lexical,2088460
+enriched,M4_LGBM_lex_rdap,2143210
+enriched,A1_LGBM_lex_rdap_noage,2151013
+enriched,A2_LGBM_rdap_only,2135372
+enriched,L0_LGBM_LEAKY_all,2175717
+enriched_live,B0_LR_lexical,10693
+enriched_live,M2_LGBM_lexical,2079049
+enriched_live,M3_LGBM_lex_dns,2116714
+enriched_live,M5_LGBM_lex_dns_rdap,2151473
+enriched_live,A3_LGBM_lex_dns_rdap_noage,2153266

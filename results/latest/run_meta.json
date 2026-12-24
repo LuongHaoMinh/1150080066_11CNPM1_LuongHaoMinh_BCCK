@@ -1,0 +1,11 @@
+{
+  "run": "C:\\BaoMat\\DT033_PhishingNRD\\results\\run_20261130_130200",
+  "seeds": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030
+  ],
+  "n_boot": 1000
+}

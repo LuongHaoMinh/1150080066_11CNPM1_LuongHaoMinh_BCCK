@@ -1,0 +1,11 @@
+domain,0,1
+error:ConnectionError,2,0
+error:ReadTimeout,5,2
+error:SSLError,19,1
+http_403,160,31
+http_429,220,229
+http_500,3,0
+http_501,4,0
+http_502,1,1
+no_rdap_server,1815,497
+not_found,73,105

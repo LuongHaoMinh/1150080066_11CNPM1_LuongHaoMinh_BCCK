@@ -1,0 +1,7 @@
+{
+  "rows": 90000,
+  "exact_duplicates_dropped": 46979,
+  "conflicting_rows_dropped": 2,
+  "after": 43019,
+  "pos": 9976
+}

@@ -1,0 +1,154 @@
+2026-11-30 13:02:01,675 INFO nrdphish.exp: Loại 2312 tên miền không có máy chủ RDAP (11.8% phishing / 14.0% benign)
+2026-11-30 13:02:01,692 INFO nrdphish.exp: Loại khỏi tập làm giàu (RDAP không thành công):
+label                     0    1
+domain                          
+error:ConnectionError     2    0
+error:ReadTimeout         5    2
+error:SSLError           19    1
+http_403                160   31
+http_429                220  229
+http_500                  3    0
+http_501                  4    0
+http_502                  1    1
+no_rdap_server         1815  497
+not_found                73  105
+2026-11-30 13:02:07,354 INFO nrdphish.exp: Tập lexical: 17028 (4257 phish) | làm giàu: 14007 (3329 phish) | làm giàu-còn sống: 10659 (1558 phish)
+2026-11-30 13:02:07,421 INFO nrdphish.exp: [lexical] time split: core=10127 val=1790 test=5111, test từ 2026-11-07 15:03:21+00:00
+2026-11-30 13:02:18,639 INFO nrdphish.exp: [lexical|time|seed 2026] B0_LR_lexical              PR-AUC=0.8019 R@1%FPR=0.5182 R@0.1%FPR=0.1638
+2026-11-30 13:02:30,228 INFO nrdphish.exp: [lexical|time|seed 2026] B1_LR_char_ngram           PR-AUC=0.8344 R@1%FPR=0.5340 R@0.1%FPR=0.2634
+2026-11-30 13:02:42,152 INFO nrdphish.exp: [lexical|time|seed 2026] M1_LGBM_lexical_nobrand    PR-AUC=0.7929 R@1%FPR=0.5040 R@0.1%FPR=0.3165
+2026-11-30 13:02:54,774 INFO nrdphish.exp: [lexical|time|seed 2026] M2_LGBM_lexical            PR-AUC=0.7938 R@1%FPR=0.5047 R@0.1%FPR=0.3046
+2026-11-30 13:03:13,474 INFO nrdphish.exp: [lexical|time|seed 2027] B0_LR_lexical              PR-AUC=0.8108 R@1%FPR=0.4988 R@0.1%FPR=0.2533
+2026-11-30 13:03:15,217 INFO nrdphish.exp: [lexical|time|seed 2027] B1_LR_char_ngram           PR-AUC=0.8290 R@1%FPR=0.5524 R@0.1%FPR=0.3155
+2026-11-30 13:03:16,964 INFO nrdphish.exp: [lexical|time|seed 2027] M1_LGBM_lexical_nobrand    PR-AUC=0.8029 R@1%FPR=0.5167 R@0.1%FPR=0.4048
+2026-11-30 13:03:18,863 INFO nrdphish.exp: [lexical|time|seed 2027] M2_LGBM_lexical            PR-AUC=0.8053 R@1%FPR=0.5330 R@0.1%FPR=0.3722
+2026-11-30 13:03:19,352 INFO nrdphish.exp: [lexical|time|seed 2028] B0_LR_lexical              PR-AUC=0.8072 R@1%FPR=0.4984 R@0.1%FPR=0.2256
+2026-11-30 13:03:20,882 INFO nrdphish.exp: [lexical|time|seed 2028] B1_LR_char_ngram           PR-AUC=0.8291 R@1%FPR=0.5149 R@0.1%FPR=0.3153
+2026-11-30 13:03:22,478 INFO nrdphish.exp: [lexical|time|seed 2028] M1_LGBM_lexical_nobrand    PR-AUC=0.8007 R@1%FPR=0.5220 R@0.1%FPR=0.3160
+2026-11-30 13:03:24,175 INFO nrdphish.exp: [lexical|time|seed 2028] M2_LGBM_lexical            PR-AUC=0.8026 R@1%FPR=0.5307 R@0.1%FPR=0.3546
+2026-11-30 13:03:24,634 INFO nrdphish.exp: [lexical|time|seed 2029] B0_LR_lexical              PR-AUC=0.8045 R@1%FPR=0.5118 R@0.1%FPR=0.2111
+2026-11-30 13:03:26,293 INFO nrdphish.exp: [lexical|time|seed 2029] B1_LR_char_ngram           PR-AUC=0.8297 R@1%FPR=0.5447 R@0.1%FPR=0.3736
+2026-11-30 13:03:27,860 INFO nrdphish.exp: [lexical|time|seed 2029] M1_LGBM_lexical_nobrand    PR-AUC=0.8026 R@1%FPR=0.5275 R@0.1%FPR=0.2873
+2026-11-30 13:03:29,649 INFO nrdphish.exp: [lexical|time|seed 2029] M2_LGBM_lexical            PR-AUC=0.8028 R@1%FPR=0.5204 R@0.1%FPR=0.2527
+2026-11-30 13:03:30,102 INFO nrdphish.exp: [lexical|time|seed 2030] B0_LR_lexical              PR-AUC=0.8046 R@1%FPR=0.4972 R@0.1%FPR=0.2096
+2026-11-30 13:03:31,435 INFO nrdphish.exp: [lexical|time|seed 2030] B1_LR_char_ngram           PR-AUC=0.8320 R@1%FPR=0.5363 R@0.1%FPR=0.3275
+2026-11-30 13:03:33,010 INFO nrdphish.exp: [lexical|time|seed 2030] M1_LGBM_lexical_nobrand    PR-AUC=0.8018 R@1%FPR=0.5155 R@0.1%FPR=0.2908
+2026-11-30 13:03:34,629 INFO nrdphish.exp: [lexical|time|seed 2030] M2_LGBM_lexical            PR-AUC=0.7998 R@1%FPR=0.5386 R@0.1%FPR=0.2693
+2026-11-30 13:03:34,725 INFO nrdphish.exp: [enriched] time split: core=8328 val=1473 test=4206, test từ 2026-11-13 06:59:49+00:00
+2026-11-30 13:03:44,628 INFO nrdphish.exp: [enriched|time|seed 2026] B0_LR_lexical              PR-AUC=0.7993 R@1%FPR=0.4826 R@0.1%FPR=0.2570
+2026-11-30 13:03:55,387 INFO nrdphish.exp: [enriched|time|seed 2026] B1_LR_char_ngram           PR-AUC=0.8175 R@1%FPR=0.5445 R@0.1%FPR=0.3069
+2026-11-30 13:04:07,348 INFO nrdphish.exp: [enriched|time|seed 2026] M2_LGBM_lexical            PR-AUC=0.7789 R@1%FPR=0.5087 R@0.1%FPR=0.2744
+2026-11-30 13:04:18,561 INFO nrdphish.exp: [enriched|time|seed 2026] M4_LGBM_lex_rdap           PR-AUC=0.9394 R@1%FPR=0.7950 R@0.1%FPR=0.7267
+2026-11-30 13:04:30,334 INFO nrdphish.exp: [enriched|time|seed 2026] A1_LGBM_lex_rdap_noage     PR-AUC=0.8283 R@1%FPR=0.5195 R@0.1%FPR=0.3818
+2026-11-30 13:04:41,133 INFO nrdphish.exp: [enriched|time|seed 2026] A2_LGBM_rdap_only          PR-AUC=0.9383 R@1%FPR=0.7831 R@0.1%FPR=0.6074
+2026-11-30 13:04:52,949 INFO nrdphish.exp: [enriched|time|seed 2026] L0_LGBM_LEAKY_all          PR-AUC=0.9592 R@1%FPR=0.8221 R@0.1%FPR=0.7570
+2026-11-30 13:05:13,885 INFO nrdphish.exp: [enriched|time|seed 2027] B0_LR_lexical              PR-AUC=0.7951 R@1%FPR=0.5106 R@0.1%FPR=0.2904
+2026-11-30 13:05:15,062 INFO nrdphish.exp: [enriched|time|seed 2027] B1_LR_char_ngram           PR-AUC=0.8159 R@1%FPR=0.5106 R@0.1%FPR=0.3500
+2026-11-30 13:05:16,468 INFO nrdphish.exp: [enriched|time|seed 2027] M2_LGBM_lexical            PR-AUC=0.7831 R@1%FPR=0.5319 R@0.1%FPR=0.3245
+2026-11-30 13:05:18,681 INFO nrdphish.exp: [enriched|time|seed 2027] M4_LGBM_lex_rdap           PR-AUC=0.9386 R@1%FPR=0.7819 R@0.1%FPR=0.7096
+2026-11-30 13:05:20,370 INFO nrdphish.exp: [enriched|time|seed 2027] A1_LGBM_lex_rdap_noage     PR-AUC=0.8275 R@1%FPR=0.5309 R@0.1%FPR=0.3255
+2026-11-30 13:05:21,885 INFO nrdphish.exp: [enriched|time|seed 2027] A2_LGBM_rdap_only          PR-AUC=0.9409 R@1%FPR=0.7585 R@0.1%FPR=0.6383
+2026-11-30 13:05:24,326 INFO nrdphish.exp: [enriched|time|seed 2027] L0_LGBM_LEAKY_all          PR-AUC=0.9608 R@1%FPR=0.8298 R@0.1%FPR=0.7426
+2026-11-30 13:05:24,716 INFO nrdphish.exp: [enriched|time|seed 2028] B0_LR_lexical              PR-AUC=0.7895 R@1%FPR=0.5097 R@0.1%FPR=0.2742
+2026-11-30 13:05:25,776 INFO nrdphish.exp: [enriched|time|seed 2028] B1_LR_char_ngram           PR-AUC=0.8273 R@1%FPR=0.5570 R@0.1%FPR=0.3710
+2026-11-30 13:05:27,528 INFO nrdphish.exp: [enriched|time|seed 2028] M2_LGBM_lexical            PR-AUC=0.7814 R@1%FPR=0.5161 R@0.1%FPR=0.2710
+2026-11-30 13:05:29,807 INFO nrdphish.exp: [enriched|time|seed 2028] M4_LGBM_lex_rdap           PR-AUC=0.9392 R@1%FPR=0.7839 R@0.1%FPR=0.7237
+2026-11-30 13:05:31,589 INFO nrdphish.exp: [enriched|time|seed 2028] A1_LGBM_lex_rdap_noage     PR-AUC=0.8359 R@1%FPR=0.5903 R@0.1%FPR=0.3828
+2026-11-30 13:05:33,145 INFO nrdphish.exp: [enriched|time|seed 2028] A2_LGBM_rdap_only          PR-AUC=0.9407 R@1%FPR=0.7667 R@0.1%FPR=0.6505
+2026-11-30 13:05:35,597 INFO nrdphish.exp: [enriched|time|seed 2028] L0_LGBM_LEAKY_all          PR-AUC=0.9622 R@1%FPR=0.8290 R@0.1%FPR=0.7634
+2026-11-30 13:05:36,002 INFO nrdphish.exp: [enriched|time|seed 2029] B0_LR_lexical              PR-AUC=0.7924 R@1%FPR=0.4791 R@0.1%FPR=0.2578
+2026-11-30 13:05:37,119 INFO nrdphish.exp: [enriched|time|seed 2029] B1_LR_char_ngram           PR-AUC=0.8195 R@1%FPR=0.5285 R@0.1%FPR=0.3394
+2026-11-30 13:05:38,600 INFO nrdphish.exp: [enriched|time|seed 2029] M2_LGBM_lexical            PR-AUC=0.7789 R@1%FPR=0.5027 R@0.1%FPR=0.2868
+2026-11-30 13:05:40,643 INFO nrdphish.exp: [enriched|time|seed 2029] M4_LGBM_lex_rdap           PR-AUC=0.9406 R@1%FPR=0.7981 R@0.1%FPR=0.7379
+2026-11-30 13:05:42,542 INFO nrdphish.exp: [enriched|time|seed 2029] A1_LGBM_lex_rdap_noage     PR-AUC=0.8369 R@1%FPR=0.5435 R@0.1%FPR=0.3373
+2026-11-30 13:05:44,053 INFO nrdphish.exp: [enriched|time|seed 2029] A2_LGBM_rdap_only          PR-AUC=0.9401 R@1%FPR=0.7981 R@0.1%FPR=0.5671
+2026-11-30 13:05:46,503 INFO nrdphish.exp: [enriched|time|seed 2029] L0_LGBM_LEAKY_all          PR-AUC=0.9622 R@1%FPR=0.8389 R@0.1%FPR=0.7615
+2026-11-30 13:05:46,906 INFO nrdphish.exp: [enriched|time|seed 2030] B0_LR_lexical              PR-AUC=0.8036 R@1%FPR=0.4885 R@0.1%FPR=0.2175
+2026-11-30 13:05:48,036 INFO nrdphish.exp: [enriched|time|seed 2030] B1_LR_char_ngram           PR-AUC=0.8290 R@1%FPR=0.5639 R@0.1%FPR=0.3978
+2026-11-30 13:05:49,485 INFO nrdphish.exp: [enriched|time|seed 2030] M2_LGBM_lexical            PR-AUC=0.7750 R@1%FPR=0.4896 R@0.1%FPR=0.2525
+2026-11-30 13:05:51,659 INFO nrdphish.exp: [enriched|time|seed 2030] M4_LGBM_lex_rdap           PR-AUC=0.9422 R@1%FPR=0.7902 R@0.1%FPR=0.6973
+2026-11-30 13:05:53,428 INFO nrdphish.exp: [enriched|time|seed 2030] A1_LGBM_lex_rdap_noage     PR-AUC=0.8378 R@1%FPR=0.5279 R@0.1%FPR=0.2918
+2026-11-30 13:05:54,965 INFO nrdphish.exp: [enriched|time|seed 2030] A2_LGBM_rdap_only          PR-AUC=0.9442 R@1%FPR=0.7934 R@0.1%FPR=0.6142
+2026-11-30 13:05:57,356 INFO nrdphish.exp: [enriched|time|seed 2030] L0_LGBM_LEAKY_all          PR-AUC=0.9638 R@1%FPR=0.8492 R@0.1%FPR=0.7694
+2026-11-30 13:05:57,445 INFO nrdphish.exp: [enriched_live] time split: core=6332 val=1124 test=3203, test từ 2026-10-15 22:47:14+00:00
+2026-11-30 13:06:09,183 INFO nrdphish.exp: [enriched_live|time|seed 2026] B0_LR_lexical              PR-AUC=0.3659 R@1%FPR=0.1389 R@0.1%FPR=0.0480
+2026-11-30 13:06:21,125 INFO nrdphish.exp: [enriched_live|time|seed 2026] M2_LGBM_lexical            PR-AUC=0.2204 R@1%FPR=0.0581 R@0.1%FPR=0.0076
+2026-11-30 13:06:32,570 INFO nrdphish.exp: [enriched_live|time|seed 2026] M3_LGBM_lex_dns            PR-AUC=0.3515 R@1%FPR=0.0833 R@0.1%FPR=0.0101
+2026-11-30 13:06:44,214 INFO nrdphish.exp: [enriched_live|time|seed 2026] M5_LGBM_lex_dns_rdap       PR-AUC=0.7252 R@1%FPR=0.4470 R@0.1%FPR=0.2955
+2026-11-30 13:06:54,744 INFO nrdphish.exp: [enriched_live|time|seed 2026] A3_LGBM_lex_dns_rdap_noage PR-AUC=0.4493 R@1%FPR=0.1591 R@0.1%FPR=0.0581
+2026-11-30 13:07:13,900 INFO nrdphish.exp: [enriched_live|time|seed 2027] B0_LR_lexical              PR-AUC=0.3632 R@1%FPR=0.1269 R@0.1%FPR=0.0075
+2026-11-30 13:07:15,432 INFO nrdphish.exp: [enriched_live|time|seed 2027] M2_LGBM_lexical            PR-AUC=0.2254 R@1%FPR=0.0423 R@0.1%FPR=0.0124
+2026-11-30 13:07:17,327 INFO nrdphish.exp: [enriched_live|time|seed 2027] M3_LGBM_lex_dns            PR-AUC=0.3514 R@1%FPR=0.0821 R@0.1%FPR=0.0100
+2026-11-30 13:07:19,523 INFO nrdphish.exp: [enriched_live|time|seed 2027] M5_LGBM_lex_dns_rdap       PR-AUC=0.7215 R@1%FPR=0.4129 R@0.1%FPR=0.1766
+2026-11-30 13:07:21,436 INFO nrdphish.exp: [enriched_live|time|seed 2027] A3_LGBM_lex_dns_rdap_noage PR-AUC=0.4695 R@1%FPR=0.1716 R@0.1%FPR=0.0224
+2026-11-30 13:07:21,756 INFO nrdphish.exp: [enriched_live|time|seed 2028] B0_LR_lexical              PR-AUC=0.3826 R@1%FPR=0.1397 R@0.1%FPR=0.0324
+2026-11-30 13:07:23,039 INFO nrdphish.exp: [enriched_live|time|seed 2028] M2_LGBM_lexical            PR-AUC=0.2186 R@1%FPR=0.0599 R@0.1%FPR=0.0125
+2026-11-30 13:07:24,868 INFO nrdphish.exp: [enriched_live|time|seed 2028] M3_LGBM_lex_dns            PR-AUC=0.3347 R@1%FPR=0.0549 R@0.1%FPR=0.0125
+2026-11-30 13:07:26,920 INFO nrdphish.exp: [enriched_live|time|seed 2028] M5_LGBM_lex_dns_rdap       PR-AUC=0.7192 R@1%FPR=0.4364 R@0.1%FPR=0.1347
+2026-11-30 13:07:28,862 INFO nrdphish.exp: [enriched_live|time|seed 2028] A3_LGBM_lex_dns_rdap_noage PR-AUC=0.4239 R@1%FPR=0.1721 R@0.1%FPR=0.0175
+2026-11-30 13:07:29,190 INFO nrdphish.exp: [enriched_live|time|seed 2029] B0_LR_lexical              PR-AUC=0.3555 R@1%FPR=0.1212 R@0.1%FPR=0.0202
+2026-11-30 13:07:30,503 INFO nrdphish.exp: [enriched_live|time|seed 2029] M2_LGBM_lexical            PR-AUC=0.2291 R@1%FPR=0.0657 R@0.1%FPR=0.0076
+2026-11-30 13:07:32,291 INFO nrdphish.exp: [enriched_live|time|seed 2029] M3_LGBM_lex_dns            PR-AUC=0.3683 R@1%FPR=0.0783 R@0.1%FPR=0.0354
+2026-11-30 13:07:34,375 INFO nrdphish.exp: [enriched_live|time|seed 2029] M5_LGBM_lex_dns_rdap       PR-AUC=0.7278 R@1%FPR=0.3990 R@0.1%FPR=0.2399
+2026-11-30 13:07:36,342 INFO nrdphish.exp: [enriched_live|time|seed 2029] A3_LGBM_lex_dns_rdap_noage PR-AUC=0.4717 R@1%FPR=0.1919 R@0.1%FPR=0.0530
+2026-11-30 13:07:36,691 INFO nrdphish.exp: [enriched_live|time|seed 2030] B0_LR_lexical              PR-AUC=0.3830 R@1%FPR=0.1385 R@0.1%FPR=0.0302
+2026-11-30 13:07:38,301 INFO nrdphish.exp: [enriched_live|time|seed 2030] M2_LGBM_lexical            PR-AUC=0.2326 R@1%FPR=0.0655 R@0.1%FPR=0.0176
+2026-11-30 13:07:40,316 INFO nrdphish.exp: [enriched_live|time|seed 2030] M3_LGBM_lex_dns            PR-AUC=0.3499 R@1%FPR=0.1058 R@0.1%FPR=0.0000
+2026-11-30 13:07:42,788 INFO nrdphish.exp: [enriched_live|time|seed 2030] M5_LGBM_lex_dns_rdap       PR-AUC=0.7174 R@1%FPR=0.3929 R@0.1%FPR=0.1738
+2026-11-30 13:07:44,751 INFO nrdphish.exp: [enriched_live|time|seed 2030] A3_LGBM_lex_dns_rdap_noage PR-AUC=0.4646 R@1%FPR=0.1511 R@0.1%FPR=0.0076
+2026-11-30 13:07:44,814 INFO nrdphish.exp: 
+          dataset      split                       model  pr_auc_mean  pr_auc_std  recall@fpr0.01_mean  recall@fpr0.001_mean
+0        enriched  random_cv               B0_LR_lexical     0.696056    0.011024             0.370691              0.183235
+1        enriched  random_cv             M2_LGBM_lexical     0.694099    0.012314             0.397723              0.271559
+2        enriched  random_cv            M4_LGBM_lex_rdap     0.867409    0.009883             0.626022              0.520578
+3        enriched       time      A1_LGBM_lex_rdap_noage     0.833285    0.004964             0.542413              0.343836
+4        enriched       time           A2_LGBM_rdap_only     0.940827    0.002143             0.779953              0.615510
+5        enriched       time               B0_LR_lexical     0.795982    0.005611             0.494108              0.259389
+6        enriched       time            B1_LR_char_ngram     0.821834    0.005932             0.540899              0.353029
+7        enriched       time           L0_LGBM_LEAKY_all     0.961649    0.001718             0.833802              0.758798
+8        enriched       time             M2_LGBM_lexical     0.779467    0.003052             0.509805              0.281817
+9        enriched       time            M4_LGBM_lex_rdap     0.939993    0.001455             0.789805              0.719019
+10  enriched_live  random_cv             M2_LGBM_lexical     0.332110    0.018122             0.111699              0.044942
+11  enriched_live  random_cv        M5_LGBM_lex_dns_rdap     0.722834    0.016787             0.400544              0.250359
+12  enriched_live       time  A3_LGBM_lex_dns_rdap_noage     0.455795    0.019842             0.169171              0.031702
+13  enriched_live       time               B0_LR_lexical     0.370026    0.012236             0.133031              0.027658
+14  enriched_live       time             M2_LGBM_lexical     0.225207    0.005831             0.058273              0.011538
+15  enriched_live       time             M3_LGBM_lex_dns     0.351138    0.011896             0.080872              0.013575
+16  enriched_live       time        M5_LGBM_lex_dns_rdap     0.722210    0.004249             0.417650              0.204087
+17        lexical  random_cv               B0_LR_lexical     0.684555    0.025211             0.346498              0.144938
+18        lexical  random_cv            B1_LR_char_ngram     0.715190    0.016611             0.404038              0.255587
+19        lexical  random_cv             M2_LGBM_lexical     0.699130    0.019605             0.379854              0.247819
+20        lexical       time               B0_LR_lexical     0.805797    0.003387             0.504889              0.212681
+21        lexical       time            B1_LR_char_ngram     0.830831    0.002321             0.536480              0.319056
+22        lexical       time     M1_LGBM_lexical_nobrand     0.800177    0.004158             0.517137              0.323086
+23        lexical       time             M2_LGBM_lexical     0.800857    0.004417             0.525497              0.310680
+2026-11-30 13:08:07,927 INFO nrdphish.exp: Error analysis: FN=205 FP=13 (ngưỡng 0.9176)
+2026-11-30 13:08:07,944 INFO nrdphish.exp: [drift|lexical] train <= 2025: 3820 (971 phish)
+2026-11-30 13:08:16,611 INFO nrdphish.exp: [drift|enriched] train <= 2025: 2469 (692 phish)
+2026-11-30 13:08:32,193 INFO nrdphish.exp: Drift:
+     dataset                   model     quarter  n_pos_mean  pr_auc_mean  recall@fpr0.01_mean  recall_mean  fpr_mean
+0   enriched  A1_LGBM_lex_rdap_noage  2026-01-01       144.0     0.346482             0.013889     0.030093  0.013059
+1   enriched  A1_LGBM_lex_rdap_noage  2026-04-01       452.0     0.267904             0.015487     0.024336  0.016499
+2   enriched  A1_LGBM_lex_rdap_noage  2026-07-01       485.0     0.267327             0.018557     0.019931  0.015510
+3   enriched  A1_LGBM_lex_rdap_noage  2026-10-01      1556.0     0.239103             0.011782     0.014996  0.013785
+4   enriched         M2_LGBM_lexical  2026-01-01       144.0     0.308660             0.032407     0.032407  0.014528
+5   enriched         M2_LGBM_lexical  2026-04-01       452.0     0.253083             0.023599     0.022124  0.009820
+6   enriched         M2_LGBM_lexical  2026-07-01       485.0     0.261712             0.023368     0.026117  0.011368
+7   enriched         M2_LGBM_lexical  2026-10-01      1556.0     0.238056             0.020994     0.021851  0.009381
+8   enriched        M4_LGBM_lex_rdap  2026-01-01       144.0     0.523488             0.069444     0.034722  0.006001
+9   enriched        M4_LGBM_lex_rdap  2026-04-01       452.0     0.458321             0.044248     0.035398  0.010752
+10  enriched        M4_LGBM_lex_rdap  2026-07-01       485.0     0.517616             0.077663     0.044674  0.007471
+11  enriched        M4_LGBM_lex_rdap  2026-10-01      1556.0     0.505791             0.073907     0.043273  0.007475
+12   lexical           B0_LR_lexical  2026-01-01       198.0     0.398380             0.058923     0.055556  0.009175
+13   lexical           B0_LR_lexical  2026-04-01       654.0     0.257729             0.016820     0.022426  0.012539
+14   lexical           B0_LR_lexical  2026-07-01       619.0     0.288439             0.030695     0.036618  0.012132
+15   lexical           B0_LR_lexical  2026-10-01      1815.0     0.257097             0.023875     0.024977  0.010931
+16   lexical        B1_LR_char_ngram  2026-01-01       198.0     0.354816             0.038721     0.037037  0.009512
+17   lexical        B1_LR_char_ngram  2026-04-01       654.0     0.262831             0.016310     0.014781  0.008861
+18   lexical        B1_LR_char_ngram  2026-07-01       619.0     0.274054             0.013463     0.014540  0.010522
+19   lexical        B1_LR_char_ngram  2026-10-01      1815.0     0.267524             0.012489     0.011938  0.008700
+20   lexical         M2_LGBM_lexical  2026-01-01       198.0     0.293545             0.030303     0.031987  0.011863
+21   lexical         M2_LGBM_lexical  2026-04-01       654.0     0.232328             0.015291     0.016310  0.011223
+22   lexical         M2_LGBM_lexical  2026-07-01       619.0     0.244777             0.014001     0.014540  0.009805
+23   lexical         M2_LGBM_lexical  2026-10-01      1815.0     0.224358             0.010468     0.013039  0.011300
+2026-11-30 13:08:34,220 INFO nrdphish.exp: Hoàn tất. Kết quả: C:\BaoMat\DT033_PhishingNRD\results\run_20261130_130200

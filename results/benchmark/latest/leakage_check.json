@@ -1,0 +1,46 @@
+{
+  "ours_lexical": {
+    "exact_domain_overlap_test_train": 0,
+    "test_pos_skeleton_seen_in_train(%)": 19.224683544303797,
+    "test_neg_skeleton_seen_in_train(%)": 2.1575253444242266,
+    "pos_rate": {
+      "core": 0.25140712945590993,
+      "val": 0.24972067039106144,
+      "test": 0.2473097241244375
+    }
+  },
+  "ours_enriched": {
+    "exact_domain_overlap_test_train": 0,
+    "test_pos_skeleton_seen_in_train(%)": 18.76355748373102,
+    "test_neg_skeleton_seen_in_train(%)": 1.5834348355663823,
+    "pos_rate": {
+      "core": 0.24927953890489912,
+      "val": 0.22471147318397827,
+      "test": 0.21921065145030907
+    }
+  },
+  "phiusiil": {
+    "exact_domain_overlap_test_train": 0,
+    "test_pos_skeleton_seen_in_train(%)": 0.0,
+    "test_neg_skeleton_seen_in_train(%)": 0.0,
+    "pos_rate": {
+      "core": 0.4937613974469719,
+      "val": 0.5260349978659837,
+      "test": 0.501787310098302
+    }
+  },
+  "marques2021": {
+    "pos_rate": {
+      "core": 0.23249095075216683,
+      "val": 0.22687122268712226,
+      "test": 0.234154656748799
+    }
+  },
+  "marques2021_noDNSType": {
+    "pos_rate": {
+      "core": 0.23249095075216683,
+      "val": 0.22687122268712226,
+      "test": 0.234154656748799
+    }
+  }
+}

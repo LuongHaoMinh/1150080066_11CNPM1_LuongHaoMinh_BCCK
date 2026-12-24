@@ -1,0 +1,443 @@
+{
+  "paper_reference": {
+    "n_domains": 15126,
+    "tld_com_share": 0.552,
+    "tld_top_share": 0.073,
+    "resolves_share": 0.683,
+    "cloudflare_share_of_resolved": 0.26,
+    "previously_registered_share": 0.257,
+    "tls_share": 0.793,
+    "lifetime_median_days": 1.0,
+    "lifetime_mean_days": 8.6,
+    "top_registrars": [
+      "NameSilo",
+      "NiceNIC"
+    ],
+    "top_asn": "AS200593 (Prospero OOO)"
+  },
+  "url_level": {
+    "n_urls": 41238,
+    "share_on_popular_domains(Tranco)": 0.8707260293903681,
+    "share_on_self_registered_candidates": 0.1292739706096319
+  },
+  "coverage": {
+    "phish_domains": 4257,
+    "rdap_ok": 3329,
+    "rdap_status_counts": {
+      "ok": 3329,
+      "no_rdap_server": 497,
+      "http_429": 229,
+      "not_found": 105,
+      "missing": 62,
+      "http_403": 31,
+      "error:ReadTimeout": 2,
+      "error:SSLError": 1,
+      "http_502": 1
+    },
+    "dns_ok": 4257
+  },
+  "age_at_first_report": {
+    "n_known": 3270,
+    "median_days": 12.424557430555556,
+    "mean_days": 1041.8366795468016,
+    "p25_days": 0.9608854166666667,
+    "p75_days": 983.6040596064815,
+    "share_le_7d": 0.4614678899082569,
+    "share_le_30d": 0.5437308868501529,
+    "share_le_90d": 0.5844036697247706,
+    "share_le_365d": 0.6770642201834862,
+    "share_created_after_report(re-registered)": 0.015620306398317813,
+    "share_reg_term_le_1y": 0.6338239711625112
+  },
+  "nrd_definition": "tạo <= 30 ngày trước lần đầu bị báo cáo trên PhishTank",
+  "n_nrd": 1778,
+  "profile_nrd_phish": {
+    "n": 1778,
+    "tld_top10": {
+      "com": 0.2368,
+      "sbs": 0.1631,
+      "cfd": 0.1074,
+      "click": 0.0641,
+      "pro": 0.0568,
+      "cyou": 0.0366,
+      "lol": 0.0298,
+      "shop": 0.0225,
+      "pics": 0.0214,
+      "digital": 0.0197
+    },
+    "tld_com_share": 0.23678290213723285,
+    "tld_top_share": 0.00843644544431946,
+    "registrar_top10": {
+      "hosting concepts b.v. d/b/a registrar.eu": 0.1569,
+      "namesilo, llc": 0.1417,
+      "global domain group llc": 0.1029,
+      "dynadot inc": 0.0866,
+      "sav.com, llc": 0.0697,
+      "nicenic international group co., limited": 0.0489,
+      "nicnames, inc.": 0.0287,
+      "aceville pte. ltd.": 0.0253,
+      "gname.com pte. ltd.": 0.0236,
+      "registrar.eu": 0.0236
+    },
+    "resolves_share(now)": 0.24746906636670415,
+    "nxdomain_share(now)": 0.6158605174353206,
+    "cloudflare_share_of_resolved(ip_or_ns)": 0.4818181818181818,
+    "ns_provider_top10": {
+      "cloudflare.com": 0.5691,
+      "all-harmless.domains": 0.1236,
+      "registrar.eu": 0.0527,
+      "domaincontrol.com": 0.0327,
+      "69host.cc": 0.0273,
+      "openprovider.nl": 0.0255,
+      "vercel-dns.com": 0.0218,
+      "namemartns.com": 0.0182,
+      "dyna-ns.net": 0.0145,
+      "njalla.no": 0.0091
+    },
+    "asn_top10(phishtank)": {
+      "13335": 0.6765,
+      "132203": 0.0534,
+      "205397": 0.0472,
+      "": 0.0455,
+      "45102": 0.0165,
+      "16509": 0.0131,
+      "202412": 0.0114,
+      "213441": 0.0114,
+      "396982": 0.0108,
+      "197769": 0.0091
+    },
+    "country_top10(phishtank)": {
+      "US": 0.7993,
+      "SG": 0.0506,
+      "": 0.0455,
+      "TR": 0.0142,
+      "CN": 0.0131,
+      "DE": 0.0102,
+      "AE": 0.0102,
+      "BD": 0.0097,
+      "SC": 0.0068,
+      "RU": 0.0051
+    },
+    "target_top10": {
+      "Other": 0.4792,
+      "Allegro": 0.3926,
+      "Amazon.com": 0.045,
+      "Bradesco": 0.0174,
+      "Netflix": 0.0135,
+      "Apple": 0.009,
+      "Interactive Brokers": 0.0073,
+      "Internal Revenue Service": 0.0062,
+      "SociÃ©tÃ© GÃ©nÃ©rale": 0.0051,
+      "PayPal": 0.0034
+    },
+    "has_mx_share": 0.06524184476940383,
+    "redacted_share": 0.26321709786276715,
+    "reg_term_le_1y_share": 0.983127109111361
+  },
+  "profile_all_selfregistered_phish": {
+    "n": 4257,
+    "tld_top10": {
+      "com": 0.3364,
+      "sbs": 0.0707,
+      "cfd": 0.0465,
+      "shop": 0.0453,
+      "top": 0.0362,
+      "click": 0.0329,
+      "pro": 0.0258,
+      "net": 0.0237,
+      "de": 0.0188,
+      "cyou": 0.0174
+    },
+    "tld_com_share": 0.3363871270848015,
+    "tld_top_share": 0.03617571059431524,
+    "registrar_top10": {
+      "hosting concepts b.v. d/b/a registrar.eu": 0.0896,
+      "namesilo, llc": 0.0852,
+      "godaddy.com, llc": 0.0797,
+      "global domain group llc": 0.0621,
+      "dynadot inc": 0.059,
+      "sav.com, llc": 0.0513,
+      "gname.com pte. ltd.": 0.0466,
+      "namecheap, inc.": 0.0346,
+      "nicenic international group co., limited": 0.0284,
+      "pdr ltd. d/b/a publicdomainregistry.com": 0.0278
+    },
+    "resolves_share(now)": 0.502701432933991,
+    "nxdomain_share(now)": 0.3887714352830632,
+    "cloudflare_share_of_resolved(ip_or_ns)": 0.3074766355140187,
+    "ns_provider_top10": {
+      "cloudflare.com": 0.3355,
+      "domaincontrol.com": 0.0611,
+      "all-harmless.domains": 0.0397,
+      "com.br": 0.0205,
+      "share-dns.com": 0.0158,
+      "registrar.eu": 0.0145,
+      "dns-parking.com": 0.012,
+      "registrar-servers.com": 0.012,
+      "technorail.com": 0.0103,
+      "vercel-dns.com": 0.0098
+    },
+    "asn_top10(phishtank)": {
+      "13335": 0.4469,
+      "132203": 0.0572,
+      "": 0.0298,
+      "16509": 0.0288,
+      "205397": 0.0201,
+      "19871": 0.0135,
+      "46606": 0.0135,
+      "16276": 0.013,
+      "31898": 0.0121,
+      "45102": 0.0109
+    },
+    "country_top10(phishtank)": {
+      "US": 0.6602,
+      "SG": 0.0638,
+      "DE": 0.0393,
+      "": 0.0298,
+      "GB": 0.0166,
+      "TR": 0.0163,
+      "AE": 0.0137,
+      "RU": 0.0128,
+      "CA": 0.0097,
+      "FR": 0.0085
+    },
+    "target_top10": {
+      "Other": 0.6537,
+      "Allegro": 0.2147,
+      "Amazon.com": 0.031,
+      "Internal Revenue Service": 0.0214,
+      "Bradesco": 0.0094,
+      "Netflix": 0.0078,
+      "Adobe": 0.0068,
+      "Microsoft": 0.0063,
+      "Apple": 0.0054,
+      "SociÃ©tÃ© GÃ©nÃ©rale": 0.0033
+    },
+    "has_mx_share": 0.31806436457599246,
+    "redacted_share": 0.23400420546710723,
+    "reg_term_le_1y_share": 0.49565421658444914
+  },
+  "profile_old_phish(>1y,likely_compromised_or_aged)": {
+    "n": 1056,
+    "tld_top10": {
+      "com": 0.6506,
+      "net": 0.0597,
+      "com.br": 0.0568,
+      "org": 0.0398,
+      "in": 0.0123,
+      "co.uk": 0.0123,
+      "com.ar": 0.0123,
+      "info": 0.0095,
+      "fr": 0.0085,
+      "link": 0.0076
+    },
+    "tld_com_share": 0.6505681818181818,
+    "tld_top_share": 0.0,
+    "registrar_top10": {
+      "godaddy.com, llc": 0.2074,
+      "gname.com pte. ltd.": 0.0826,
+      "namecheap, inc.": 0.0681,
+      "pdr ltd. d/b/a publicdomainregistry.com": 0.0588,
+      "tucows domains inc.": 0.0382,
+      "enom, llc": 0.0258,
+      "ionos se": 0.0186,
+      "dynadot inc": 0.0155,
+      "network solutions, llc": 0.0144,
+      "ovh sas": 0.0144
+    },
+    "resolves_share(now)": 0.8929924242424242,
+    "nxdomain_share(now)": 0.043560606060606064,
+    "cloudflare_share_of_resolved(ip_or_ns)": 0.22481442205726404,
+    "ns_provider_top10": {
+      "cloudflare.com": 0.2173,
+      "domaincontrol.com": 0.102,
+      "com.br": 0.0443,
+      "dns-parking.com": 0.0206,
+      "hostgator.com": 0.0165,
+      "bluehost.com": 0.0144,
+      "registrar-servers.com": 0.0113,
+      "namecheaphosting.com": 0.0103,
+      "ovh.net": 0.0103,
+      "share-dns.com": 0.0103
+    },
+    "asn_top10(phishtank)": {
+      "13335": 0.1572,
+      "16509": 0.0549,
+      "19871": 0.0483,
+      "46606": 0.0464,
+      "31898": 0.0341,
+      "16276": 0.0322,
+      "26496": 0.0312,
+      "132203": 0.0312,
+      "398101": 0.0189,
+      "24940": 0.018
+    },
+    "country_top10(phishtank)": {
+      "US": 0.5928,
+      "DE": 0.054,
+      "SG": 0.0407,
+      "GB": 0.0303,
+      "FR": 0.0246,
+      "CA": 0.0218,
+      "TR": 0.0199,
+      "BR": 0.017,
+      "JP": 0.0161,
+      "AR": 0.0152
+    },
+    "target_top10": {
+      "Other": 0.8636,
+      "Internal Revenue Service": 0.0445,
+      "Microsoft": 0.0152,
+      "Adobe": 0.0142,
+      "Amazon.com": 0.0085,
+      "eBay, Inc.": 0.0038,
+      "Optus": 0.0038,
+      "Google": 0.0028,
+      "Apple": 0.0028,
+      "PayPal": 0.0028
+    },
+    "has_mx_share": 0.7054924242424242,
+    "redacted_share": 0.16003787878787878,
+    "reg_term_le_1y_share": 0.0
+  },
+  "monthly_counts": {
+    "2024-12-01 00:00:00+00:00": {
+      "reported_nrd": 0,
+      "reported_all": 11
+    },
+    "2025-01-01 00:00:00+00:00": {
+      "reported_nrd": 1,
+      "reported_all": 21
+    },
+    "2025-02-01 00:00:00+00:00": {
+      "reported_nrd": 1,
+      "reported_all": 14
+    },
+    "2025-03-01 00:00:00+00:00": {
+      "reported_nrd": 0,
+      "reported_all": 19
+    },
+    "2025-04-01 00:00:00+00:00": {
+      "reported_nrd": 1,
+      "reported_all": 24
+    },
+    "2025-05-01 00:00:00+00:00": {
+      "reported_nrd": 0,
+      "reported_all": 25
+    },
+    "2025-06-01 00:00:00+00:00": {
+      "reported_nrd": 2,
+      "reported_all": 33
+    },
+    "2025-07-01 00:00:00+00:00": {
+      "reported_nrd": 0,
+      "reported_all": 44
+    },
+    "2025-08-01 00:00:00+00:00": {
+      "reported_nrd": 1,
+      "reported_all": 52
+    },
+    "2025-09-01 00:00:00+00:00": {
+      "reported_nrd": 4,
+      "reported_all": 41
+    },
+    "2025-10-01 00:00:00+00:00": {
+      "reported_nrd": 2,
+      "reported_all": 42
+    },
+    "2025-11-01 00:00:00+00:00": {
+      "reported_nrd": 7,
+      "reported_all": 53
+    },
+    "2025-12-01 00:00:00+00:00": {
+      "reported_nrd": 1,
+      "reported_all": 26
+    },
+    "2026-01-01 00:00:00+00:00": {
+      "reported_nrd": 2,
+      "reported_all": 54
+    },
+    "2026-02-01 00:00:00+00:00": {
+      "reported_nrd": 7,
+      "reported_all": 69
+    },
+    "2026-03-01 00:00:00+00:00": {
+      "reported_nrd": 17,
+      "reported_all": 75
+    },
+    "2026-04-01 00:00:00+00:00": {
+      "reported_nrd": 47,
+      "reported_all": 138
+    },
+    "2026-05-01 00:00:00+00:00": {
+      "reported_nrd": 95,
+      "reported_all": 266
+    },
+    "2026-06-01 00:00:00+00:00": {
+      "reported_nrd": 95,
+      "reported_all": 250
+    },
+    "2026-07-01 00:00:00+00:00": {
+      "reported_nrd": 116,
+      "reported_all": 221
+    },
+    "2026-08-01 00:00:00+00:00": {
+      "reported_nrd": 105,
+      "reported_all": 205
+    },
+    "2026-09-01 00:00:00+00:00": {
+      "reported_nrd": 95,
+      "reported_all": 193
+    },
+    "2026-10-01 00:00:00+00:00": {
+      "reported_nrd": 230,
+      "reported_all": 391
+    },
+    "2026-11-01 00:00:00+00:00": {
+      "reported_nrd": 937,
+      "reported_all": 1424
+    }
+  },
+  "cloudflare_asn_at_report": {
+    "nrd": 0.6692913385826772,
+    "all_selfregistered": 0.4439746300211416
+  },
+  "comparison_with_paper": [
+    {
+      "metric": "Tỉ lệ .com",
+      "paper": 0.552,
+      "ours_nrd30": 0.23678290213723285,
+      "ours_all_selfregistered": 0.3363871270848015
+    },
+    {
+      "metric": "Tỉ lệ .top",
+      "paper": 0.073,
+      "ours_nrd30": 0.00843644544431946,
+      "ours_all_selfregistered": 0.03617571059431524
+    },
+    {
+      "metric": "Phân giải được IP (đo 30/11/2026)",
+      "paper": 0.683,
+      "ours_nrd30": 0.24746906636670415,
+      "ours_all_selfregistered": 0.502701432933991
+    },
+    {
+      "metric": "Cloudflare / đã phân giải (IP hoặc NS, đo lại)",
+      "paper": 0.26,
+      "ours_nrd30": 0.4818181818181818,
+      "ours_all_selfregistered": 0.3074766355140187
+    },
+    {
+      "metric": "Cloudflare AS13335 lúc báo cáo (PhishTank)",
+      "paper": 0.26,
+      "ours_nrd30": 0.6692913385826772,
+      "ours_all_selfregistered": 0.4439746300211416
+    },
+    {
+      "metric": "Đã từng đăng ký trước (paper) ~ tạo sau báo cáo (ours, cận dưới)",
+      "paper": 0.257,
+      "ours_nrd30": NaN,
+      "ours_all_selfregistered": 0.015620306398317813
+    }
+  ]
+}

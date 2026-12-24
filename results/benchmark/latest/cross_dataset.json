@@ -1,0 +1,92 @@
+[
+  {
+    "train": "ours_lexical",
+    "test": "phiusiil",
+    "model": "LR",
+    "n_test": 4466,
+    "pos_rate": 0.5022391401701747,
+    "AUROC": 0.6355313647356728,
+    "AUPRC": 0.6539325291031329
+  },
+  {
+    "train": "ours_lexical",
+    "test": "phiusiil",
+    "model": "RandomForest",
+    "n_test": 4466,
+    "pos_rate": 0.5022391401701747,
+    "AUROC": 0.5766882282240002,
+    "AUPRC": 0.5842577421387717
+  },
+  {
+    "train": "ours_lexical",
+    "test": "phiusiil",
+    "model": "LightGBM (đề tài)",
+    "n_test": 4466,
+    "pos_rate": 0.5022391401701747,
+    "AUROC": 0.6090245476053957,
+    "AUPRC": 0.6268714846169088
+  },
+  {
+    "train": "ours_lexical",
+    "test": "phiusiil",
+    "model": "CharNgram-LR",
+    "n_test": 4466,
+    "pos_rate": 0.5022391401701747,
+    "AUROC": 0.6281956018915448,
+    "AUPRC": 0.6345412913880818
+  },
+  {
+    "train": "ours_lexical",
+    "test": "phiusiil",
+    "model": "CharCNN",
+    "n_test": 4466,
+    "pos_rate": 0.5022391401701747,
+    "AUROC": 0.6286063364224661,
+    "AUPRC": 0.6514217848854416
+  },
+  {
+    "train": "phiusiil",
+    "test": "ours_lexical",
+    "model": "LR",
+    "n_test": 5097,
+    "pos_rate": 0.24798901314498725,
+    "AUROC": 0.8308192181818782,
+    "AUPRC": 0.6626556364981933
+  },
+  {
+    "train": "phiusiil",
+    "test": "ours_lexical",
+    "model": "RandomForest",
+    "n_test": 5097,
+    "pos_rate": 0.24798901314498725,
+    "AUROC": 0.7909314967949882,
+    "AUPRC": 0.5654520709875208
+  },
+  {
+    "train": "phiusiil",
+    "test": "ours_lexical",
+    "model": "LightGBM (đề tài)",
+    "n_test": 5097,
+    "pos_rate": 0.24798901314498725,
+    "AUROC": 0.8276006870713029,
+    "AUPRC": 0.6349108925183735
+  },
+  {
+    "train": "phiusiil",
+    "test": "ours_lexical",
+    "model": "CharNgram-LR",
+    "n_test": 5097,
+    "pos_rate": 0.24798901314498725,
+    "AUROC": 0.8467388055758288,
+    "AUPRC": 0.6293026031720231
+  },
+  {
+    "train": "phiusiil",
+    "test": "ours_lexical",
+    "model": "CharCNN",
+    "n_test": 5097,
+    "pos_rate": 0.24798901314498725,
+    "AUROC": 0.8506852136839638,
+    "AUPRC": 0.6888776671067489
+  }
+]

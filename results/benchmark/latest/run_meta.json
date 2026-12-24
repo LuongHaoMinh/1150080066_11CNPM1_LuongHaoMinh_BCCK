@@ -1,0 +1,15 @@
+{
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "datasets": [
+    "ours_lexical",
+    "ours_enriched",
+    "phiusiil",
+    "marques2021",
+    "marques2021_noDNSType"
+  ],
+  "B": 1000
+}
