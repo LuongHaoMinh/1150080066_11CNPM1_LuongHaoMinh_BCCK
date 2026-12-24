@@ -1,0 +1,19 @@
+year,short,model,input,dataset,metric,value,doi,note
+2020,Aljofey et al.,Char-level CNN,URL,"Bộ tự thu thập; 3 bộ chuẩn",Accuracy,95.02,10.3390/electronics9091514,"98,58% / 95,46% / 95,22% trên 3 bộ chuẩn"
+2020,Tajaddodianfar et al. (Texception),Char+word CNN,URL,Dữ liệu sản xuất (dịch vụ trình duyệt),TPR @ FPR 0.01%,,10.1109/ICASSP40776.2020.9053670,"TPR tăng 126,7% so với phương pháp văn bản truyền thống"
+2020,Palaniappan et al.,Logistic Regression,"Tên miền + DNS + web",Active DNS,—,,10.1016/j.procs.2020.04.071,Kết hợp đặc trưng lexical/DNS/web
+2021,Haynes et al.,ANN / BERT / ELECTRA,URL,Tự thu thập,Accuracy (ANN chỉ URL),86.2,10.1016/j.procs.2021.07.040,"ANN URL+HTML > 96%; transformer tiền huấn luyện vượt ANN chỉ URL"
+2021,Maneriker et al. (URLTran),Transformer (BERT/RoBERTa),URL,Dữ liệu sản xuất (dịch vụ trình duyệt),TPR @ FPR 0.01%,86.80,10.1109/MILCOM52596.2021.9653028,"Baseline tốt nhất kế tiếp 71,20%"
+2022,Aslam et al.,XGBoost + SHAP/LIME,Đặc trưng tên miền,"45.000 mẫu tên miền",Accuracy,98.56,10.3390/su14127375,"AUC 0,9991"
+2022,Kara et al.,Random Forest,"URL + tên miền (11 đặc trưng)",32.928 mẫu,Accuracy,98.90,10.1109/ACCESS.2022.3223111,
+2023,Alshingiti et al.,CNN / LSTM-CNN / LSTM,URL,Tự thu thập,Accuracy (CNN),99.2,10.3390/electronics12010232,"LSTM-CNN 97,6%; LSTM 96,8%"
+2023,Zhou et al.,LightGBM,Đặc trưng tên miền,—,—,,10.3390/sym15010180,"Kết hợp 2 nhóm đặc trưng tên miền tốt hơn 1 nhóm (abstract không nêu số)"
+2023,Alnemari & Alshammari,"ANN, SVM, DT, RF",Đặc trưng URL/tên miền,UCI Phishing Websites,—,,10.3390/app13084649,RF tốt nhất (abstract không nêu số)
+2023,Bozkir et al. (GramBeddings),"CNN+LSTM+Attention trên n-gram",URL,800.000 URL (cân bằng),—,,10.1016/j.cose.2022.102964,
+2024,Prasad & Chandra (PhiUSIIL),Similarity index + incremental learning,URL + mã nguồn trang,PhiUSIIL (235.795 URL),Accuracy,99.24,10.1016/j.cose.2023.103545,"99,79% với tiền huấn luyện"
+2024,Opara et al. (WebPhish),CNN trên embedding URL+HTML,URL + HTML,Tự thu thập,Accuracy,98.0,10.1016/j.eswa.2023.121183,
+2024,Sahingoz et al. (DEPHIDES),"ANN, CNN, RNN, BRNN, Attention",URL,~5 triệu URL,Accuracy (CNN),98.74,10.1109/ACCESS.2024.3352629,
+2024,Rashid et al.,Unsupervised Domain Adaptation,URL,3 bộ dữ liệu,ΔF1 chéo tập,,10.1016/j.comnet.2024.110398,"Mô hình URL không tổng quát chéo tập; UDA tăng F1 chéo tập 0,06 (tới ~0,2)"
+2024,Chiang & Tsai (MDSCB),Ensemble theo khối chống concept drift,Liên kết client–domain DNS,Nhiều bộ thực + tổng hợp,—,,10.1109/TNSM.2024.3435516,Xử lý concept drift và mất cân bằng
+2025,Chiba et al. (DomainLynx),LLM + tri thức miền,Tên miền mới đăng ký,1.649 tên miền squatting,Accuracy,94.7,10.1109/ACCESS.2025.3542036,"Thực tế 1 tháng: 34.359 tên miền nghi ngờ / 2,09 triệu đăng ký mới"
+2026,Agarwal & Vasek,Nghiên cứu đo lường (không có mô hình),NRD phishing,15.126 tên miền (CDA),—,,10.1093/cybsec/tyag020,Bài báo nền của đề tài

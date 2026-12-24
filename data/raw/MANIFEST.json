@@ -1,0 +1,69 @@
+{
+  "phishtank": {
+    "file": "phishtank_online-valid.json",
+    "source_url": "https://raw.githubusercontent.com/ProKn1fe/phishtank-database/master/online-valid.json",
+    "downloaded_at": "2026-11-30T03:56:58+00:00",
+    "attempts": [
+      {
+        "url": "https://data.phishtank.com/data/online-valid.json",
+        "result": "http 429, 237 bytes"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/ProKn1fe/phishtank-database/master/online-valid.json",
+        "result": "http 200, 24020079 bytes"
+      }
+    ],
+    "sha256": "a720749dbe3ff4dbf93052d6060e49b809569d974c512d3442d1c5004fcd0c87",
+    "bytes": 24020079,
+    "license": "PhishTank data: free for research use, attribution to PhishTank/Cisco Talos required (see phishtank.org/developer_info.php)"
+  },
+  "tranco": {
+    "file": "tranco_top-1m.csv.zip",
+    "source_url": "https://tranco-list.eu/top-1m.csv.zip",
+    "downloaded_at": "2026-11-30T03:56:59+00:00",
+    "attempts": [
+      {
+        "url": "https://tranco-list.eu/top-1m.csv.zip",
+        "result": "http 200, 9701049 bytes"
+      }
+    ],
+    "sha256": "dfad86869bff7efb754694dc777143ae60d8e8713484ab0217eb5b73add16533",
+    "bytes": 9701049,
+    "license": "Tranco list: free for research, cite Le Pochat et al. NDSS 2019"
+  },
+  "iana_rdap_bootstrap": {
+    "file": "iana_rdap_dns.json",
+    "source_url": "https://data.iana.org/rdap/dns.json",
+    "downloaded_at": "2026-11-30T03:57:00+00:00",
+    "attempts": [
+      {
+        "url": "https://data.iana.org/rdap/dns.json",
+        "result": "http 200, 71324 bytes"
+      }
+    ],
+    "sha256": "85c09e5c0ddeb09fe657aefc122d48ddb66ca20dc30ea7f6035d4dee849bd49d",
+    "bytes": 71324
+  },
+  "phiusiil": {
+    "file": "external/phiusiil_data.csv",
+    "source_url": "https://archive.ics.uci.edu/static/public/967/data.csv",
+    "downloaded_at": "2026-12-02T04:21:24+00:00",
+    "sha256": "a236549cd369cd80bd478ff8e1779cbf44c58d5c3f79f7a51a1adbed7d06d1c6",
+    "bytes": 56854345,
+    "license": "CC BY 4.0",
+    "dataset_doi": "10.17632/shwpxscxy2.2",
+    "paper_doi": "10.1016/j.cose.2023.103545",
+    "note": "235.795 URL (134.850 legit label=1; 100.945 phishing label=0)"
+  },
+  "marques2021": {
+    "file": "external/marques_BenignAndMaliciousDataset.csv",
+    "source_url": "https://data.mendeley.com/public-files/datasets/623sshkdrz/files/ac5af003-38ea-408a-b126-ed99bb77b48a/file_downloaded",
+    "downloaded_at": "2026-12-02T04:21:25+00:00",
+    "sha256": "b0e50977577597574c7aee1f1b119de7c6599d85f687d43cfa24f6edab816b8e",
+    "bytes": 12633896,
+    "license": "CC BY 4.0",
+    "dataset_doi": "10.17632/623sshkdrz.5",
+    "paper_doi": "10.1016/j.dib.2021.107342",
+    "note": "90.000 ten mien (50/50), cot Domain an danh, 32 dac trung tinh san"
+  }
+}

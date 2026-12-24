@@ -1,0 +1,11 @@
+name,year,owner,size,classes,granularity,annotation,updated,access,doi_or_url
+PhishTank,2006–nay,OpenDNS / Cisco Talos,"~42 nghìn URL online (30/11/2026)",Phishing (đã xác minh),URL + thời điểm gửi/xác minh + IP/ASN,Cộng đồng gửi và bỏ phiếu,Liên tục,"Miễn phí, cần ghi nguồn; endpoint bị giới hạn tần suất",https://phishtank.org/developer_info.php
+Tranco,2019–nay,Le Pochat et al.,1 triệu tên miền,Phổ biến (dùng làm benign),eTLD+1 + hạng,Tổng hợp nhiều bảng xếp hạng (trung bình 30 ngày),Hằng ngày,Miễn phí cho nghiên cứu,10.14722/ndss.2019.23386
+UCI Phishing Websites,2012,"Mohammad, McCluskey","11.055 mẫu, 30 đặc trưng",Phishing / hợp lệ,Đặc trưng đã rời rạc hoá (không có URL),PhishTank + MillerSmiles + Google,Không,UCI ML Repository,10.24432/C51W2X
+ISCX-URL2016,2016,Canadian Institute for Cybersecurity (Mamun et al.),—,"Benign, spam, phishing, malware, defacement",URL + đặc trưng lexical,—,Không,Miễn phí (CIC),10.1007/978-3-319-46298-1_30
+Vrbančič et al.,2020,"Vrbančič, Fister, Podgorelec","58.645 và 88.647 website",Phishing / hợp lệ,—,—,Không,Mendeley Data,10.1016/j.dib.2020.106438
+Marques et al. (DNS logs),2021,"Marques, Malta, Magalhães","90.000 tên miền (50/50), 34 đặc trưng",Độc hại / không độc hại,Đặc trưng tính sẵn (tên miền đã ẩn danh),Nhật ký DNS độc hại / sạch + làm giàu OSINT,Không,"Mendeley Data, CC BY 4.0",10.17632/623sshkdrz.5
+GramBeddings,2023,"Bozkir, Dalgıç, Aydos","800.000 URL (cân bằng)",Phishing / hợp lệ,URL,—,Không,Công khai,10.1016/j.cose.2022.102964
+PhiUSIIL,2024,"Prasad, Chandra","235.795 URL (100.945 phishing), 54 đặc trưng",Phishing / hợp lệ,URL + đặc trưng URL/HTML,—,Không (cập nhật cuối 05/2024),"UCI / Mendeley, CC BY 4.0",10.17632/shwpxscxy2.2
+DEPHIDES,2024,"Sahingoz, Buber, Kugu","~5 triệu URL",Phishing / hợp lệ,URL,—,Không,Được chia sẻ cùng bài báo,10.1109/ACCESS.2024.3352629
+CDA feed (bài báo nền),2023–2024,Cyber Defence Alliance,15.126 tên miền NRD,NRD phishing,FQDN hằng ngày,Đối tác xác minh,—,Không công khai,10.1093/cybsec/tyag020
